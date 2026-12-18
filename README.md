@@ -14,7 +14,7 @@ Termux report case manager with URL/UID selection and a live local activity moni
 ```bash
 pkg update -y
 pkg install python git -y
-git clone https://github.com/YOUR_USERNAME/FB-Attack-auto-report-.git
+git clone https://github.com/sayanrhustan/FB-Attack-auto-report-.git
 cd FB-Attack-auto-report-
 python main.py
 ```
