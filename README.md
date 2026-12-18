@@ -16,7 +16,7 @@ A lightweight Python/Termux Facebook report **case manager**.
 ```bash
 pkg update -y
 pkg install python git -y
-git clone https://github.com/YOUR_USERNAME/SAYAN-FB-ATTACK.git
+git clone https://github.com/sayanrhustan/FB-Attack-auto-report-.git
 cd SAYAN-FB-ATTACK
 python main.py
 ```
